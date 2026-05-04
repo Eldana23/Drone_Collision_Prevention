@@ -8,19 +8,19 @@ The goal is to process drone location data and identify pairs of drones that are
 
 The work is organized into four main tasks:
 
-1. **Task 1 — Closest Pair in 2D**
+1. **Task 1 Closest Pair in 2D**
    - Finds the closest pair of drones in 2D space.
    - Compares a brute-force baseline with an optimized divide-and-conquer approach.
 
-2. **Task 2 — Closest Pair in 3D**
+2. **Task 2 Closest Pair in 3D**
    - Extends the closest-pair problem to 3D space.
    - Compares a brute-force baseline with an optimized 3D closest-pair approach.
 
-3. **Task 3 — Top-k Closest Pairs in 3D**
+3. **Task 3 Top-k Closest Pairs in 3D**
    - Finds the top `k` closest drone pairs in 3D.
    - Uses pruning and heap-based tracking to avoid storing all possible pairs unnecessarily.
 
-4. **Task 4 — Dynamic Top-k Closest Pairs**
+4. **Task 4 Dynamic Top-k Closest Pairs**
    - Implements a proof-of-concept dynamic tracker for drone locations that change over time.
    - Updates results incrementally instead of recomputing everything from scratch.
 
@@ -156,6 +156,3 @@ The full written analysis, complexity discussion, correctness arguments, tables,
 - Runtime depends heavily on dataset size and machine specifications.
 - Very large brute-force experiments may be skipped or limited because quadratic algorithms can become impractical.
 
-## Author
-
-Prepared for AI1225 — Algorithms and Data Structures.
